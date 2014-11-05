@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gradient Border</title>
+  <style>
+    body { background: #f0f0f0; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .box { width: 200px; height: 200px; background: white; border-radius: 20px; padding: 5px; }
+    .border { background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #f9ca24); background-size: 400%; animation: animate 6s ease infinite; padding: 3px; border-radius: 20px; }
+    @keyframes animate { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  </style>
+</head>
+<body>
+  <div class="border">
+    <div class="box"></div>
+  </div>
+</body>
+</html>
